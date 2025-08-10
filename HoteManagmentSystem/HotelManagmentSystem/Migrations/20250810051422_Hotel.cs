@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace HotelManagmentSystem.Migrations
 {
     /// <inheritdoc />
-    public partial class Hotelss : Migration
+    public partial class Hotel : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)

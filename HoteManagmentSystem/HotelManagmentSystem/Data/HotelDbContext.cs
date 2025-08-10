@@ -21,7 +21,7 @@ namespace HotelManagmentSystem.Data
             if (!optionsBuilder.IsConfigured)
             {
                 optionsBuilder.UseSqlServer(
-                    "Server=localhost;Database=HotelDB;Trusted_Connection=True;TrustServerCertificate=True;",
+                    @"Server=localhost;Database=HotelDB;Trusted_Connection=True;TrustServerCertificate=True;",
                     options => options.EnableRetryOnFailure()
                 );
             }

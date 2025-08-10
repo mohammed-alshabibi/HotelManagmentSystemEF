@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace HotelManagmentSystem.Migrations
 {
     [DbContext(typeof(HotelDbContext))]
-    [Migration("20250810045356_Hotelss")]
-    partial class Hotelss
+    [Migration("20250810051422_Hotel")]
+    partial class Hotel
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
